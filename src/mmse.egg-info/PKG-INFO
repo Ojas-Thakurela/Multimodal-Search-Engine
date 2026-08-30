@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: mmse
+Version: 0.1.0
+Summary: Multimodal (CLIP) search engine over Food101
+Requires-Python: >=3.10

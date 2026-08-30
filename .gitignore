@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+data/
+models/
+index/
+
+.hf_cache/
+*.jsonl
+*.index
